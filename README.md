@@ -24,3 +24,11 @@
 
 ## 技術スタック
 HTML / CSS（3D Transform） / Vanilla JavaScript
+
+## デモ
+
+https://toukanno.github.io/memory-match/
+
+## ライセンス
+
+[MIT License](LICENSE)
